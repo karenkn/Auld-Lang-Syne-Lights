@@ -29,7 +29,7 @@ const uint8_t noteColors[7][3] = {   // red, green, blue: each 0 to 63
   {63, 16,  0},   // LOW_D   orange
   {63, 40,  0},   // NOTE_F  yellow
   { 0, 63,  0},   // NOTE_G  green
-  { 0, 50, 50},   // NOTE_A  cyan=
+  { 0, 50, 50},   // NOTE_A  cyan
   { 0,  0, 63},   // HIGH_C  blue
   {63,  0, 50}    // HIGH_D  magenta
 };
