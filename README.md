@@ -1,3 +1,9 @@
+
+
+https://github.com/user-attachments/assets/98e2a7fd-758c-41e7-b58a-22f230f6e5bf
+
+
+
 # Auld-Lang-Syne-Lights
 This uses the **Jewelbots Arduino Library** (https://github.com/Jewelbots/arduino-library) to program the LEDs on a friendship bracelet with timed instructions synced to a simple arrangement of Auld Lang Syne.
 
