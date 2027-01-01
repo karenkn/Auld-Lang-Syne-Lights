@@ -11,6 +11,6 @@ Each note of the melody is assigned an LED color, and the lights combos increase
 
 Created with the assistance of Claude Code, who also helped with arranging the melody! 
 
-This took an afternoon and was relatively simple; the hardest challenge was figuring out how to get the code to upload into the Jewelbot hardware. After much argument with Claude, it asked me to find another USB-A cable "capable of transferring data", which turned out to be the fix!
+This took an afternoon and was relatively simple; the hardest challenge was figuring out how to get the code to upload into the Jewelbot hardware. After much argument with Claude, it asked me to find another Micro-B to USB A cable "capable of transferring data", which turned out to be the fix!
 
 Best wishes for a happy and healthy 2027!! 
